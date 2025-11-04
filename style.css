@@ -1,0 +1,30 @@
+
+body {margin:0; font-family:'Cairo', sans-serif; direction:rtl; color:#222;}
+h1,h2,h3{margin:0; font-weight:700;}
+p{line-height:1.6;}
+
+.hero{position:relative; height:500px; overflow:hidden;}
+.hero-img{width:100%; height:100%; object-fit:cover; filter:brightness(0.5);}
+.overlay{position:absolute; inset:0; display:flex; flex-direction:column; justify-content:center; align-items:center; color:#fff; text-align:center;}
+.overlay h1{font-size:40px; margin-bottom:10px;}
+.overlay p{font-size:20px;}
+
+.intro{background:#2a1f5d; color:#fff; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-around; padding:60px 20px;}
+.intro .text{max-width:500px;}
+.intro .images img{width:200px; margin:10px; border-radius:10px;}
+
+.menu{background:#fff; padding:60px 20px; text-align:center;}
+.menu h2{color:#2a1f5d; font-size:32px; margin-bottom:20px;}
+.meals{display:flex; justify-content:center; gap:50px; flex-wrap:wrap;}
+.meal h3{color:#2a1f5d; margin-bottom:10px;}
+.menu-img{display:block; margin:30px auto; width:300px; border-radius:10px;}
+
+.chef{background:#fff; text-align:center; padding:40px 20px;}
+.chef h2{color:#2a1f5d; margin-bottom:10px;}
+
+.feature{position:relative; color:#fff;}
+.feature img{width:100%; height:400px; object-fit:cover; filter:brightness(0.5);}
+.feature .text{position:absolute; top:0; right:0; bottom:0; left:0; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:20px;}
+
+.footer{background:#2a1f5d; color:#fff; text-align:center; padding:40px 20px;}
+.footer h2{margin-bottom:10px;}
